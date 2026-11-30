@@ -85,7 +85,7 @@ create_version_variables(g4pii v1_3)
 create_version_variables(g4radiative v5_6)
 create_version_variables(g4surface v2_2)
 create_version_variables(g4tendl v1_4)
-create_version_variables(geant4reweight v01_24_01)
+create_version_variables(geant4reweight v01_24_02)
 
 # ifdh
 create_version_variables(libwda v2_30_1)
@@ -103,8 +103,8 @@ create_version_variables(genie_phyopt v3_06_00)
 create_version_variables(genie_xsec v3_06_00)
 create_version_variables(lhapdf v6_5_5)
 create_version_variables(log4cpp v1_1_3e)
-create_version_variables(dk2nudata v01_12_00a)
-create_version_variables(dk2nugenie v01_12_00b)
+create_version_variables(dk2nudata v01_13_00)
+create_version_variables(dk2nugenie v01_13_00)
 create_version_variables(abseil_cpp v20230802_1)
 create_version_variables(protobuf v3_21_12a)
 create_version_variables(pygccxml v2_2_1b)
@@ -157,26 +157,26 @@ create_version_variables(cstxsd v4_0_0j)
 create_version_variables(cstxsd_dist NAME cstxsd ${CSTXSD_VERSION})
 
 # nutools
-create_version_variables(nusimdata v1_30_00)
+create_version_variables(nusimdata v1_30_01)
 create_version_variables(nufinder v1_03_01)
-create_version_variables(nuevdb v1_10_00)
-create_version_variables(nug4 v1_20_00)
-create_version_variables(nugen v1_25_00)
+create_version_variables(nuevdb v1_10_01)
+create_version_variables(nug4 v1_20_01)
+create_version_variables(nugen v1_25_01)
 # nurandom and nusystematics are only used by LArSoft
 create_version_variables(nurandom v1_12_00)
 create_version_variables(systematicstools v01_06_00)
-create_version_variables(nusystematics v1_08_00)
+create_version_variables(nusystematics v1_08_01)
 
-create_version_variables(nutools v3_24_00)
+create_version_variables(nutools v3_24_01)
 create_version_variables(nutools_dist NAME nutools ${NUTOOLS_VERSION})
-set(nulite_suffix a) # Reset when no longer needed
+set(nulite_suffix ) # Reset when no longer needed
 create_version_variables(nulite ${NUTOOLS_VERSION}${nulite_suffix})
 
 create_version_variables(nulite_base ${NULITE_VERSION})
 create_version_variables(nubase ${NULITE_VERSION})
 create_version_variables(nu ${NULITE_VERSION})
 
-create_version_variables(ppfx v02_22_00)
+create_version_variables(ppfx v02_22_01)
 
 # NOvA
 create_version_variables(castxml v0_5_1)
