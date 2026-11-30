@@ -108,7 +108,7 @@ create_version_variables(dk2nugenie v01_13_00)
 create_version_variables(abseil_cpp v20230802_1)
 create_version_variables(protobuf v3_21_12a)
 create_version_variables(pygccxml v2_2_1b)
-create_version_variables(inclxx v5_2_9_5g)
+create_version_variables(inclxx v5_2_9_5h)
 # hep_hpc
 create_version_variables( hdf5 v1_12_2b )
 create_version_variables( hep_hpc v0_15_00 )
